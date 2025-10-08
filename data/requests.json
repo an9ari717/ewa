@@ -1,0 +1,71 @@
+[
+  {
+    "id": 1,
+    "title": "New Laptop Purchase",
+    "createdBy": "isa",
+    "status": "Completed",
+    "history": [
+      {
+        "step": "Created",
+        "by": "isa",
+        "date": "2025-10-07T09:40:35.132Z",
+        "comment": ""
+      },
+      {
+        "step": "Pending Director",
+        "by": "manager_ali",
+        "date": "2025-10-07T09:43:03.583Z",
+        "comment": "ok"
+      },
+      {
+        "step": "Completed",
+        "by": "director_sara",
+        "role": "Director",
+        "date": "2025-10-07T09:49:48.048Z",
+        "comment": "Approved by director"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Office Supplies Order",
+    "createdBy": "isa",
+    "status": "Completed",
+    "history": [
+      {
+        "step": "Created",
+        "by": "isa",
+        "date": "2025-10-07T09:48:00.049Z",
+        "comment": ""
+      },
+      {
+        "step": "Pending Director",
+        "by": "manager_ali",
+        "role": "Manager",
+        "date": "2025-10-08T06:27:33.754Z",
+        "comment": "ok by manager"
+      },
+      {
+        "step": "Completed",
+        "by": "director_sara",
+        "role": "Director",
+        "date": "2025-10-08T06:27:42.621Z",
+        "comment": "ok by director"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Laptop Purchase 2",
+    "createdBy": "isa",
+    "status": "Pending Manager",
+    "history": [
+      {
+        "step": "Created",
+        "by": "isa",
+        "date": "2025-10-08T06:27:25.572Z",
+        "comment": ""
+      }
+    ]
+  }
+]
